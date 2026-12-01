@@ -1,0 +1,17 @@
+data=[{"name":"muqeet","age":17,"htno":101010},
+{"name":"someone","age":17,"htno":101010},
+{"name":"sometwo","age":48,"htno":59786},
+{"name":"somethree","age":53,"htno":33687},
+{"name":"somefour","age":59,"htno":446656},
+{"name":"somefive","age":88,"htno":545463},
+{"name":"somesix","age":76,"htno":5446654646},
+{"name":"someseven","age":21,"htno":44656}
+] 
+print(data[0]["name"],data[0]["age"],data[0]["htno"])
+print(data[1]["name"],data[1]["age"],data[1]["htno"])
+print(data[2]["name"],data[2]["age"],data[2]["htno"])
+print(data[3]["name"],data[3]["age"],data[3]["htno"])
+print(data[4]["name"],data[4]["age"],data[4]["htno"])
+print(data[5]["name"],data[5]["age"],data[5]["htno"])
+print(data[6]["name"],data[6]["age"],data[6]["htno"])
+print(data[7]["name"],data[7]["age"],data[7]["htno"])

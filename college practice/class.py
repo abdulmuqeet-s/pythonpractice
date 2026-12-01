@@ -1,0 +1,6 @@
+name= input("enter your name gng: ")
+age=int(input("enter your age nga: "))
+marks=float(input('enter your marks looser: '))
+print("welcome dear ",name,"sir")
+print("age = ",age)
+print("marks = ",marks,"your da topper sirrrrrrrrrrrrrrrr")
